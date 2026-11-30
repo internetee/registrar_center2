@@ -36,7 +36,10 @@ module Authentication
   private
 
   def auth_info
-    cached_data = Rails.cache.fetch(session[:uuid]) || ''
+    uuid = session[:uuid]
+    return if uuid.blank?
+
+    cached_data = Rails.cache.read(uuid) || ''
     decrypted_data = Encryptor.decrypt(cached_data)
     return unless decrypted_data
 
