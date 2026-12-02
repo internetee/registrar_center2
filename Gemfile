@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby '3.2.2'
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem 'rails', '~> 7.0.2', '>= 7.0.2.2'
+gem 'rails', '~> 7.2.0', '>= 7.2.4'
 
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem 'sprockets-rails'
@@ -24,8 +24,8 @@ gem 'stimulus-rails'
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem 'jbuilder'
 
-# Use Redis adapter to run Action Cable in production
-# gem "redis", "~> 4.0"
+# Redis for Action Cable (production) and Rails.cache (production)
+gem 'redis', '~> 5.0'
 
 # Use Kredis to get higher-level data types in Redis [https://github.com/rails/kredis]
 # gem "kredis"
@@ -52,13 +52,15 @@ gem 'wicked'
 
 gem 'countries', require: 'countries/global'
 
+# gem 'voog_footer', path: 'vendor/gems/voog_footer'
+gem 'voog_footer', github: 'internetee/voog_footer'
+
 gem 'wicked_pdf'
 gem 'wkhtmltopdf-binary', '~> 0.12.6.5'
 
 gem 'omniauth', '>=2.0.0'
+gem 'omniauth_openid_connect'
 gem 'omniauth-rails_csrf_protection'
-gem 'omniauth-tara', github: 'internetee/omniauth-tara'
-# gem 'omniauth-tara', path: 'vendor/gems/omniauth-tara'
 
 gem 'coderay', '~> 1.1', '>= 1.1.2'
 
