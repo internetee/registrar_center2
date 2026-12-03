@@ -224,7 +224,7 @@ GEM
     prettyprint (0.2.0)
     prism (1.9.0)
     public_suffix (7.0.5)
-    puma (6.3.1)
+    puma (8.1.4)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (2.2.26)
@@ -408,7 +408,7 @@ DEPENDENCIES
   omniauth-rails_csrf_protection
   omniauth_openid_connect
   pagy
-  puma (~> 6.0)
+  puma (~> 8.0)
   rails (~> 7.2.0, >= 7.2.4)
   redis (~> 5.0)
   rspec-rails
